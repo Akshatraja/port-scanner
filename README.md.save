@@ -1,0 +1,9 @@
+# Port Scanner
+
+A simple Python-based port scanner to identify open ports on a given IP or domain.
+
+## Usage
+
+```bash
+python3 scanner.py
+
